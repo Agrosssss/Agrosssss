@@ -4,8 +4,12 @@ Arquitecto | WINE Design Studio | Automatizando flujos de trabajo en arquitectur
 
 Construyo herramientas pequeñas para automatizar las partes repetitivas del trabajo de arquitectura: modelado, documentación y gestión de proyectos.
 
-**Uso:** SketchUp (Ruby) · AutoCAD (AutoLISP) · Revit · JavaScript · Pine Script
+## 🛠️ Programas
 
-## 📊 GitHub Stats
+<img src="programas.svg" width="100%" alt="Programas y nivel de manejo">
 
-![Lenguajes más usados](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Agrosssss&theme=tokyonight)
+**Programación:** Ruby · AutoLISP · JavaScript · Pine Script
+
+## 🌍 Idiomas
+
+Español (nativo) · Inglés (C1) · Catalán (básico)

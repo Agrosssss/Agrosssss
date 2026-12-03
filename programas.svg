@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="396" viewBox="0 0 1200 396" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#2962FF"/><stop offset="1" stop-color="#7B61FF"/></linearGradient></defs>
+<rect width="1200" height="396" rx="14" fill="#131722"/>
+<text x="32.0" y="50" fill="#D1D4DC" font-size="20" font-weight="600">Arquitectura y BIM</text>
+<rect x="32.0" y="62" width="263.0" height="2" fill="url(#g)" opacity=".6"/>
+<text x="32.0" y="104" fill="#D1D4DC" font-size="16">AutoCAD</text>
+<text x="295.0" y="104" fill="#787B86" font-size="13" text-anchor="end">5/5</text>
+<rect x="32.0" y="114" width="263.0" height="10" rx="5" fill="#2A2E39"/>
+<rect x="32.0" y="114" width="263.0" height="10" rx="5" fill="url(#g)"/>
+<text x="32.0" y="162" fill="#D1D4DC" font-size="16">SketchUp</text>
+<text x="295.0" y="162" fill="#787B86" font-size="13" text-anchor="end">5/5</text>
+<rect x="32.0" y="172" width="263.0" height="10" rx="5" fill="#2A2E39"/>
+<rect x="32.0" y="172" width="263.0" height="10" rx="5" fill="url(#g)"/>
+<text x="32.0" y="220" fill="#D1D4DC" font-size="16">Revit</text>
+<text x="295.0" y="220" fill="#787B86" font-size="13" text-anchor="end">3/5</text>
+<rect x="32.0" y="230" width="263.0" height="10" rx="5" fill="#2A2E39"/>
+<rect x="32.0" y="230" width="157.8" height="10" rx="5" fill="url(#g)"/>
+<text x="32.0" y="278" fill="#D1D4DC" font-size="16">QGIS</text>
+<text x="295.0" y="278" fill="#787B86" font-size="13" text-anchor="end">3/5</text>
+<rect x="32.0" y="288" width="263.0" height="10" rx="5" fill="#2A2E39"/>
+<rect x="32.0" y="288" width="157.8" height="10" rx="5" fill="url(#g)"/>
+<text x="32.0" y="336" fill="#D1D4DC" font-size="16">Rhino</text>
+<text x="295.0" y="336" fill="#787B86" font-size="13" text-anchor="end">1/5</text>
+<rect x="32.0" y="346" width="263.0" height="10" rx="5" fill="#2A2E39"/>
+<rect x="32.0" y="346" width="52.6" height="10" rx="5" fill="url(#g)"/>
+<text x="323.0" y="50" fill="#D1D4DC" font-size="20" font-weight="600">Visualización</text>
+<rect x="323.0" y="62" width="263.0" height="2" fill="url(#g)" opacity=".6"/>
+<text x="323.0" y="104" fill="#D1D4DC" font-size="16">Twinmotion</text>
+<text x="586.0" y="104" fill="#787B86" font-size="13" text-anchor="end">5/5</text>
+<rect x="323.0" y="114" width="263.0" height="10" rx="5" fill="#2A2E39"/>
+<rect x="323.0" y="114" width="263.0" height="10" rx="5" fill="url(#g)"/>
+<text x="323.0" y="162" fill="#D1D4DC" font-size="16">V-Ray</text>
+<text x="586.0" y="162" fill="#787B86" font-size="13" text-anchor="end">3/5</text>
+<rect x="323.0" y="172" width="263.0" height="10" rx="5" fill="#2A2E39"/>
+<rect x="323.0" y="172" width="157.8" height="10" rx="5" fill="url(#g)"/>
+<text x="614.0" y="50" fill="#D1D4DC" font-size="20" font-weight="600">Diseño y edición</text>
+<rect x="614.0" y="62" width="263.0" height="2" fill="url(#g)" opacity=".6"/>
+<text x="614.0" y="104" fill="#D1D4DC" font-size="16">Photoshop</text>
+<text x="877.0" y="104" fill="#787B86" font-size="13" text-anchor="end">5/5</text>
+<rect x="614.0" y="114" width="263.0" height="10" rx="5" fill="#2A2E39"/>
+<rect x="614.0" y="114" width="263.0" height="10" rx="5" fill="url(#g)"/>
+<text x="614.0" y="162" fill="#D1D4DC" font-size="16">InDesign</text>
+<text x="877.0" y="162" fill="#787B86" font-size="13" text-anchor="end">5/5</text>
+<rect x="614.0" y="172" width="263.0" height="10" rx="5" fill="#2A2E39"/>
+<rect x="614.0" y="172" width="263.0" height="10" rx="5" fill="url(#g)"/>
+<text x="614.0" y="220" fill="#D1D4DC" font-size="16">Lightroom</text>
+<text x="877.0" y="220" fill="#787B86" font-size="13" text-anchor="end">5/5</text>
+<rect x="614.0" y="230" width="263.0" height="10" rx="5" fill="#2A2E39"/>
+<rect x="614.0" y="230" width="263.0" height="10" rx="5" fill="url(#g)"/>
+<text x="614.0" y="278" fill="#D1D4DC" font-size="16">Illustrator</text>
+<text x="877.0" y="278" fill="#787B86" font-size="13" text-anchor="end">4/5</text>
+<rect x="614.0" y="288" width="263.0" height="10" rx="5" fill="#2A2E39"/>
+<rect x="614.0" y="288" width="210.4" height="10" rx="5" fill="url(#g)"/>
+<text x="614.0" y="336" fill="#D1D4DC" font-size="16">Premiere Pro</text>
+<text x="877.0" y="336" fill="#787B86" font-size="13" text-anchor="end">3/5</text>
+<rect x="614.0" y="346" width="263.0" height="10" rx="5" fill="#2A2E39"/>
+<rect x="614.0" y="346" width="157.8" height="10" rx="5" fill="url(#g)"/>
+<text x="905.0" y="50" fill="#D1D4DC" font-size="20" font-weight="600">Otros</text>
+<rect x="905.0" y="62" width="263.0" height="2" fill="url(#g)" opacity=".6"/>
+<text x="905.0" y="104" fill="#D1D4DC" font-size="16">Excel</text>
+<text x="1168.0" y="104" fill="#787B86" font-size="13" text-anchor="end">4/5</text>
+<rect x="905.0" y="114" width="263.0" height="10" rx="5" fill="#2A2E39"/>
+<rect x="905.0" y="114" width="210.4" height="10" rx="5" fill="url(#g)"/>
+<text x="905.0" y="162" fill="#D1D4DC" font-size="16">Ableton Live</text>
+<text x="1168.0" y="162" fill="#787B86" font-size="13" text-anchor="end">4/5</text>
+<rect x="905.0" y="172" width="263.0" height="10" rx="5" fill="#2A2E39"/>
+<rect x="905.0" y="172" width="210.4" height="10" rx="5" fill="url(#g)"/>
+</svg>
