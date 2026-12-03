@@ -8,4 +8,4 @@ Construyo herramientas pequeñas para automatizar las partes repetitivas del tra
 
 ## 📊 GitHub Stats
 
-![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=Agrosssss&layout=compact&theme=tokyonight&hide_border=true)
+![Lenguajes más usados](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Agrosssss&theme=tokyonight)
